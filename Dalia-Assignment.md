@@ -1,5 +1,3 @@
-# Dalia Assignment
-
 ## Resume Builder Backend
 
 Design and build a service that supports a frontend browser based application that
